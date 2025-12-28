@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Profile Form</title>
+<style>
+table { margin:auto; }
+td { padding:6px; }
+body { text-align:center; }
+</style>
+</head>
+<body>
+
+<h2>Student Profile</h2>
+
+<form action="ProfileServlet" method="post">
+<table>
+<tr><td>Student ID:</td><td><input name="studentId"></td></tr>
+<tr><td>Name:</td><td><input name="name"></td></tr>
+<tr><td>Programme:</td><td><input name="programme"></td></tr>
+<tr><td>Hobby:</td><td><input name="hobby"></td></tr>
+<tr><td>Email:</td><td><input name="email"></td></tr>
+<tr><td colspan="2" align="center">
+<button type="submit">Save</button>
+</td></tr>
+</table>
+</form>
+
+<br>
+<a href="viewProfiles.jsp">View All Profiles</a>
+
+</body>
+</html>
